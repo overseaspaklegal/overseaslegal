@@ -118,7 +118,7 @@ a {
 ================================ */
 
 .hero {
-  min-height: 660px;
+  min-height: 755px;
   background:
     linear-gradient(
       90deg,
@@ -126,7 +126,7 @@ a {
       rgba(10, 25, 41, 0.72) 48%,
       rgba(10, 25, 41, 0.18)
     ),
-    url('/images/bradcam.png') center / cover;
+    url('/images/bradcam.jpg') center / cover;
 
   position: relative;
   color: white;

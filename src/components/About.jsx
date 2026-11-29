@@ -30,7 +30,7 @@ export default function About() {
 
           <p>
             Legal matters can feel complex. Our aim is to make
-            the process clearer for overseas pakistanies by listening carefully,
+            the process clearer for overseas pakistanis by listening carefully,
             understanding your concerns and helping you
             identify practical next steps.
           </p>
