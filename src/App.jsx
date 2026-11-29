@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -7,5 +8,5 @@ import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
 
 export default function App() {
-  return <><Header /><main><Hero /><About /><PracticeAreas /><CallbackForm /></main><Footer /><WhatsAppButton /></>;
+  return <><Header /><main><Hero /><About /><PracticeAreas /><CallbackForm /></main><Footer /><WhatsAppButton /><Analytics /></>;
 }
