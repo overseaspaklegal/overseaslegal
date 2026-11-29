@@ -7,7 +7,7 @@ export default function About() {
         {/* About Image */}
         <div className="about-photo">
           <img
-            src="/images/about1.png"
+            src="/images/2.png"
             alt="Legal professional working at a desk"
           />
 

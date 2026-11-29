@@ -30,8 +30,8 @@ export default function Footer() {
         <div>
           <h4>Get in touch</h4>
 
-          <a href="mailto:netgear057@gmail.com">
-            netgear057@gmail.com
+          <a href="mailto:overseaspaklegal@gmail.com">
+            overseaspaklegal@gmail.com
           </a>
 
           <a href="#contact">Send an enquiry</a>

@@ -15,23 +15,21 @@ export default function Hero() {
 
         {/* Main Heading */}
         <h1>
-          Clarity when
+          Legal Support 
           <br />
-          <em>it matters most.</em>
+          <em> in Pakistan.</em>
         </h1>
 
         {/* Description */}
         <p>
-          Thoughtful legal guidance for overseas Pakistani individuals,
-          families and businesses — wherever your
-          next step takes you.
+         Reliable legal guidance and representation for overseas Pakistanis, families, and businesses. We help you navigate complex legal matters in Pakistan with clarity, confidence, and professional care.
         </p>
 
         {/* Hero Buttons */}
         <div className="hero-actions">
 
           <a className="btn btn-gold" href="#contact">
-            Speak to our team
+            Get Legal Assistance
             <span>→</span>
           </a>
 

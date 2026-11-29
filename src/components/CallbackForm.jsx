@@ -68,7 +68,7 @@ export default function CallbackForm() {
 
     try {
       const res = await fetch(
-        'https://formsubmit.co/ajax/netcode4.0@gmail.com',
+        'https://formsubmit.co/ajax/overseaspaklegal@gmail.com',
         {
           method: 'POST',
           headers: {
