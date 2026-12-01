@@ -674,7 +674,7 @@ a {
 
 .whatsapp-float {
   position: fixed;
-  left: 24px;
+  right: 24px;
   bottom: 23px;
   z-index: 70;
   background: #1eae61;
